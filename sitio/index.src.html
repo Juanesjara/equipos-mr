@@ -118,9 +118,9 @@
 
   /* servicios */
   .sv-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px}
-  .cards4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+  .cards4{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
   .sv{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line)}
-  .sv img{width:100%;height:186px;object-fit:cover}
+  .sv img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
   .sv-body{display:flex;flex-direction:column;gap:10px;padding:22px 22px 24px;flex:1}
   .sv h3{margin:0;font-size:17px;line-height:1.22;color:var(--charcoal);text-transform:uppercase}
   .sv p{margin:0;font-size:15px;line-height:1.55;color:#6B675F;flex:1}
@@ -173,6 +173,8 @@
   .fbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;
         padding-top:20px;padding-bottom:20px;border-top:1px solid var(--gray-line);font-size:14px;color:var(--on-gray)}
 
+  /* 5 columnas: el titulo se achica con la pantalla para que ELECTROMECANICOS no se salga */
+  @media (min-width:1181px){ .cards4{gap:16px} .sv-body{padding:22px 16px 24px} .sv h3{font-size:min(16.5px,1.18vw)} }
   @media (max-width:1180px){ .cards4{grid-template-columns:repeat(2,minmax(0,1fr))} }
   @media (max-width:1000px){
     .nav-links,.nav-tel{display:none}
@@ -303,9 +305,11 @@
     </div>
     <div class="cards4">
       <article class="sv"><img src="s-andamio.jpg" alt="Andamio multidireccional"><div class="sv-body"><h3 class="dsp">Andamio multidireccional</h3><p>Alquiler de maquinaria para construcción</p><a href="https://wa.me/573134143862?text=Hola%2C%20quiero%20cotizar%3A%20Andamio%20multidireccional." target="_blank" rel="noopener">Cotizar →</a></div></article>
-      <article class="sv"><img src="s-estructuras.jpg" alt="Estructuras y puntales"><div class="sv-body"><h3 class="dsp">Estructuras</h3><p>Alquiler de maquinaria para construcción</p><a href="https://wa.me/573134143862?text=Hola%2C%20quiero%20cotizar%3A%20Estructuras." target="_blank" rel="noopener">Cotizar →</a></div></article>
+      <article class="sv"><img src="s-estructuras.jpg" alt="Encofrado con vigas amarillas sobre andamio y puntales"><div class="sv-body"><h3 class="dsp">Estructuras</h3><p>Alquiler de maquinaria para construcción</p><a href="https://wa.me/573134143862?text=Hola%2C%20quiero%20cotizar%3A%20Estructuras." target="_blank" rel="noopener">Cotizar →</a></div></article>
       <article class="sv"><img src="s-electro.jpg" alt="Equipos electromecánicos"><div class="sv-body"><h3 class="dsp">Equipos electromecánicos</h3><p>Alquiler de maquinaria para construcción</p><a href="https://wa.me/573134143862?text=Hola%2C%20quiero%20cotizar%3A%20Equipos%20electromec%C3%A1nicos." target="_blank" rel="noopener">Cotizar →</a></div></article>
-      <article class="sv"><img src="s-miniretro.jpg" alt="Miniexcavadora Bobcat"><div class="sv-body"><h3 class="dsp">Mini retro</h3><a href="https://wa.me/573134143862?text=Hola%2C%20quiero%20cotizar%3A%20Mini%20retro." target="_blank" rel="noopener">Cotizar →</a></div></article>
+      <article class="sv"><img src="s-miniretro.jpg" alt="Miniexcavadora Bobcat"><div class="sv-body"><h3 class="dsp">Mini retro</h3><p>Alquiler de mini retroexcavadora para excavaciones, zanjas y movimiento de tierra</p><a href="https://wa.me/573134143862?text=Hola%2C%20quiero%20cotizar%3A%20Mini%20retro." target="_blank" rel="noopener">Cotizar →</a></div></article>
+      <article class="sv"><img src="s-minicargador.jpg" alt="Minicargador CAT 236D3"><div class="sv-body"><h3 class="dsp">Mini cargador</h3><p>Alquiler de minicargador para cargue de material, llenos y limpieza de terreno</p><a href="https://wa.me/573134143862?text=Hola%2C%20quiero%20cotizar%3A%20Mini%20cargador." target="_blank" rel="noopener">Cotizar →</a></div></article>
+      <article class="sv"><img src="s-compresor.jpg" alt="Compresor portátil Kaeser M57"><div class="sv-body"><h3 class="dsp">Compresor</h3><p>Alquiler de compresor portátil para martillos neumáticos y herramientas de aire en obra</p><a href="https://wa.me/573134143862?text=Hola%2C%20quiero%20cotizar%3A%20Compresor." target="_blank" rel="noopener">Cotizar →</a></div></article>
       <article class="sv"><img src="s-usados.jpg" alt="Venta de equipos usados"><div class="sv-body"><h3 class="dsp">Venta de equipos usados</h3><p>Otros servicios</p><a href="https://wa.me/573134143862?text=Hola%2C%20quiero%20cotizar%3A%20Venta%20de%20equipos%20usados." target="_blank" rel="noopener">Cotizar →</a></div></article>
       <article class="sv"><img src="s-transporte.jpg" alt="Servicio de transporte"><div class="sv-body"><h3 class="dsp">Servicio de transporte</h3><p>Otros servicios</p><a href="https://wa.me/573134143862?text=Hola%2C%20quiero%20cotizar%3A%20Servicio%20de%20transporte." target="_blank" rel="noopener">Cotizar →</a></div></article>
       <article class="sv"><img src="s-mantenimiento.jpg" alt="Mantenimiento externo"><div class="sv-body"><h3 class="dsp">Mantenimiento externo</h3><p>Otros servicios</p><a href="https://wa.me/573134143862?text=Hola%2C%20quiero%20cotizar%3A%20Mantenimiento%20externo." target="_blank" rel="noopener">Cotizar →</a></div></article>
@@ -343,6 +347,8 @@
           <option>Estructuras</option>
           <option>Equipos electromecánicos</option>
           <option>Mini retro</option>
+          <option>Mini cargador</option>
+          <option>Compresor</option>
           <option>Venta de equipos usados</option>
           <option>Servicio de transporte</option>
           <option>Mantenimiento externo</option>
@@ -415,6 +421,8 @@
       <a href="#servicios">Estructuras</a>
       <a href="#servicios">Equipos electromecánicos</a>
       <a href="#servicios">Mini retro</a>
+      <a href="#servicios">Mini cargador</a>
+      <a href="#servicios">Compresor</a>
       <a href="#servicios">Venta de equipos usados</a>
       <a href="#servicios">Servicio de transporte</a>
       <a href="#servicios">Mantenimiento externo</a>
