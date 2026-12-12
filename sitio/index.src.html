@@ -120,7 +120,7 @@
   .sv-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px}
   .cards4{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
   .sv{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line)}
-  .sv img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .sv img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
   .sv-body{display:flex;flex-direction:column;gap:10px;padding:22px 22px 24px;flex:1}
   .sv h3{margin:0;font-size:17px;line-height:1.22;color:var(--gray);text-transform:uppercase}
   .sv p{margin:0;font-size:15px;line-height:1.55;color:var(--gray);flex:1}
@@ -174,8 +174,9 @@
         padding-top:20px;padding-bottom:20px;border-top:1px solid var(--gray-line);font-size:14px;color:var(--on-gray)}
 
   /* 5 columnas: el titulo se achica con la pantalla para que ELECTROMECANICOS no se salga */
-  @media (min-width:1181px){ .cards4{gap:16px} .sv-body{padding:22px 16px 24px} .sv h3{font-size:min(16.5px,1.18vw)} }
-  @media (max-width:1180px){ .cards4{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  @media (min-width:1001px){ .cards4{gap:16px} .sv-body{padding:22px 16px 24px} .sv h3{font-size:min(16.5px,1.18vw)} }
+  @media (min-width:1001px) and (max-width:1180px){ .cards4{gap:12px} .sv-body{padding:18px 12px 20px} }
+  @media (max-width:1000px){ .cards4{grid-template-columns:repeat(2,minmax(0,1fr))} }
   @media (max-width:1000px){
     .nav-links,.nav-tel{display:none}
     .two,.contact{grid-template-columns:1fr}
